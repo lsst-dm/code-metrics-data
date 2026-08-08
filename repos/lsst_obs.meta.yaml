@@ -1,0 +1,6 @@
+name: lsst_obs
+url: lsst_obs
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

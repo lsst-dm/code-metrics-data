@@ -1,0 +1,6 @@
+name: drp_pipe
+url: drp_pipe
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

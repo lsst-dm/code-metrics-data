@@ -1,0 +1,6 @@
+name: sdm_schemas
+url: sdm_schemas
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

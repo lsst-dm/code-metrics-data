@@ -1,0 +1,6 @@
+name: meas_extensions_multiprofit
+url: meas_extensions_multiprofit
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

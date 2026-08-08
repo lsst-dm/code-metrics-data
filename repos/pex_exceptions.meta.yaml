@@ -1,0 +1,6 @@
+name: pex_exceptions
+url: pex_exceptions
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

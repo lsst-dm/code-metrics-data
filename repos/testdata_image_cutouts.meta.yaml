@@ -1,0 +1,6 @@
+name: testdata_image_cutouts
+url: testdata_image_cutouts
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

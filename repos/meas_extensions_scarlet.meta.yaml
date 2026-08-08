@@ -1,0 +1,6 @@
+name: meas_extensions_scarlet
+url: meas_extensions_scarlet
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

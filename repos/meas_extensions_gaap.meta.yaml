@@ -1,0 +1,6 @@
+name: meas_extensions_gaap
+url: meas_extensions_gaap
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

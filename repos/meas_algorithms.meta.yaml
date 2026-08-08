@@ -1,0 +1,6 @@
+name: meas_algorithms
+url: meas_algorithms
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

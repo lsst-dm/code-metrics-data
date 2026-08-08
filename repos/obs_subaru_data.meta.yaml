@@ -1,0 +1,6 @@
+name: obs_subaru_data
+url: obs_subaru_data
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: kht
+url: kht
+mode: first-parent
+branch: origin/lsst-dev
+tag_pattern: w.*
+exclude_dirs: []

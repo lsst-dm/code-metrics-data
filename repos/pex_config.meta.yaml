@@ -1,0 +1,6 @@
+name: pex_config
+url: pex_config
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

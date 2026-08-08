@@ -1,0 +1,6 @@
+name: descwl_shear_sims
+url: descwl_shear_sims
+mode: first-parent
+branch: origin/lsst-dev
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: testdata_deblender
+url: testdata_deblender
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

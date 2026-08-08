@@ -1,0 +1,6 @@
+name: ctrl_platform_s3df
+url: ctrl_platform_s3df
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

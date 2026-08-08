@@ -1,0 +1,6 @@
+name: ctrl_bps_parsl
+url: ctrl_bps_parsl
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

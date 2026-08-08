@@ -1,0 +1,6 @@
+name: testdata_cfht
+url: testdata_cfht
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

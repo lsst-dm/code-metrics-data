@@ -1,0 +1,6 @@
+name: lsst_bps_plugins
+url: lsst_bps_plugins
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

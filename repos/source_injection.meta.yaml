@@ -1,0 +1,6 @@
+name: source_injection
+url: source_injection
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

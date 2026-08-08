@@ -1,0 +1,6 @@
+name: cp_verify
+url: cp_verify
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: lsst_apps
+url: lsst_apps
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

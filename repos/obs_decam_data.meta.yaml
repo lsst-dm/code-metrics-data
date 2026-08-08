@@ -1,0 +1,6 @@
+name: obs_decam_data
+url: obs_decam_data
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

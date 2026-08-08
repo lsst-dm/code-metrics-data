@@ -1,0 +1,6 @@
+name: fgcmcal
+url: fgcmcal
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

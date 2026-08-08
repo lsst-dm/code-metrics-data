@@ -1,0 +1,6 @@
+name: modelfit_parameters
+url: modelfit_parameters
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

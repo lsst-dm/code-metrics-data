@@ -1,0 +1,6 @@
+name: analysis_ap
+url: analysis_ap
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

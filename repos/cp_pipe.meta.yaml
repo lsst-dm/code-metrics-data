@@ -1,0 +1,6 @@
+name: cp_pipe
+url: cp_pipe
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

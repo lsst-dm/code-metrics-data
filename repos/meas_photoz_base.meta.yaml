@@ -1,0 +1,6 @@
+name: meas_photoz_base
+url: meas_photoz_base
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

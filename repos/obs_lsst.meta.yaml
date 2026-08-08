@@ -1,0 +1,6 @@
+name: obs_lsst
+url: obs_lsst
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

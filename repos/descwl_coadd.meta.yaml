@@ -1,0 +1,6 @@
+name: descwl_coadd
+url: descwl_coadd
+mode: first-parent
+branch: origin/lsst-dev
+tag_pattern: w.*
+exclude_dirs: []

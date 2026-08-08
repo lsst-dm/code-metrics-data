@@ -1,0 +1,6 @@
+name: alert_packet
+url: alert_packet
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: ap_verify_testdata
+url: ap_verify_testdata
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

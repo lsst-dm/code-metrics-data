@@ -1,0 +1,6 @@
+name: daf_base
+url: daf_base
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

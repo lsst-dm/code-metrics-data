@@ -1,0 +1,6 @@
+name: meas_transiNet
+url: meas_transiNet
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

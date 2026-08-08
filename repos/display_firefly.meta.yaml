@@ -1,0 +1,6 @@
+name: display_firefly
+url: display_firefly
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

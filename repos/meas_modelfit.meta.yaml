@@ -1,0 +1,6 @@
+name: meas_modelfit
+url: meas_modelfit
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: pipelines_check
+url: pipelines_check
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: dax_apdb
+url: dax_apdb
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

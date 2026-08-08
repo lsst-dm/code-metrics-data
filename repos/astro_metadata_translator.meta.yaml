@@ -1,0 +1,6 @@
+name: astro_metadata_translator
+url: astro_metadata_translator
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: fgcm
+url: fgcm
+mode: first-parent
+branch: origin/master
+tag_pattern: w.*
+exclude_dirs: []

@@ -1,0 +1,6 @@
+name: ap_association
+url: ap_association
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []

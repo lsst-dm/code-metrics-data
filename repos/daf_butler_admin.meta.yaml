@@ -1,0 +1,6 @@
+name: daf_butler_admin
+url: daf_butler_admin
+mode: first-parent
+branch: origin/main
+tag_pattern: w.*
+exclude_dirs: []
